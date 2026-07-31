@@ -1,96 +1,297 @@
-<a href="https://suitecrm.com">
-  <img width="180px" height="41px" src="https://suitecrm.com/wp-content/uploads/2017/12/logo.png" align="right" />
-</a>
+# SuiteCRM Procurement Management System
 
-# SuiteCRM 7.15.1
+A customized Procurement Management System built on **SuiteCRM 7.15.1** during my internship at the **Department of Science and Technology – Advanced Science and Technology Institute (DOST-ASTI)**.
 
-[![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/SuiteCRM/SuiteCRM/issues)
-[![GitHub contributors](https://img.shields.io/github/contributors/SuiteCRM/suitecrm)](https://github.com/SuiteCRM/SuiteCRM/graphs/contributors)
-[![LICENSE](https://img.shields.io/github/license/suitecrm/suitecrm.svg)](https://github.com/SuiteCRM/suitecrm/blob/hotfix/LICENSE.txt)
+This project extends the core functionality of SuiteCRM into a government-oriented procurement management platform by introducing custom procurement modules, supplier access, group email integration, workflow automation, and procurement monitoring.
 
+---
 
+## Features
 
-[Website](https://suitecrm.com) |
-[Demo](https://suitecrm.com/demo/) |
-[Maintainers](https://suitecrm.com/about/about-us/suitecrm-ltd/) |
-[Contributors](https://github.com/SuiteCRM/SuiteCRM/graphs/contributors) |
-[Community Forum](https://community.suitecrm.com/) |
-[Partners](https://suitecrm.com/about/about-us/partners/) |
-[Extensions Directory](https://store.suitecrm.com/?tag=suitecrm) |
-[Translations](https://sourceforge.net/projects/suitecrmtranslations/)
+### Procurement Workflow
 
-[SuiteCRM](https://suitecrm.com) is the award-winning open-source, enterprise-ready Customer Relationship Management (CRM) software application.
+The system follows the procurement process:
 
-Our vision is to be the most adopted open source enterprise CRM in the world, giving users full control of their data and freedom to own and customise their business solution.
+```
+Request
+    ↓
+Market Analysis
+    ↓
+Procurement Opportunity
+    ↓
+Request for Quotation (RFQ)
+    ↓
+Supplier Quotations
+    ↓
+Evaluation
+    ↓
+Contract
+    ↓
+Meeting
+    ↓
+Reminder & Monitoring
+```
 
-SuiteCRM 7 is a mature and stable CRM with a large community and regular releases containing new features, security patches and bug fixes from both our community and the SuiteCRM team.
+---
 
-You may also be interested in [SuiteCRM 8](https://github.com/SuiteCRM/SuiteCRM-Core) the latest version of SuiteCRM. At the time of writing, SuiteCRM 8 is in the levelling up phase and not yet as feature complete. More information is available on the [SuiteCRM Journey ](https://suitecrm.com/the-suitecrm-8-journey/).
+## Custom Modules
 
-### Getting Started
+- Market Analysis
+- Procurement Items
+- Procurement Opportunities
+- Request for Quotation (RFQ)
+- Supplier Quotes
+- Contracts
+- Meetings
+- Supplier Management
+- Group Email Integration
 
-SuiteCRM 7 is compatible with most Linux and Windows servers. Test and development servers can be deployed locally, however for best performance and compatibility we recommend hosting on a linux based server with a properly configured LAMP Stack. As SuiteCRM is based on standard technologies like Apache, PHP and MySQL, the CRM can be self-hosted on your own internal network, on a public cloud provider or on a fully managed hosting service.
+---
 
-#### Key System Requirements
-* **Web Server:** Apache (recommended) or IIS
-* **PHP:** 8.1 - 8.4
-* **Database:** MySQL or MariaDB (recommended) or MSSQL
+## Supplier Portal
 
-Please see our [Compatibility Matrix](https://docs.suitecrm.com/admin/compatibility-matrix/) and [Installation Guide](https://docs.suitecrm.com/admin/installation-guide/downloading-installing/) for more detail.
+Suppliers are able to:
 
-SuiteCRM Ltd, the authors and maintainers of SuiteCRM offer a range of [fully managed hosting](https://suitecrm.com/suitecrmhosted/) services. These are ideal for organisations who don't have the in house knowledge or experience to host and maintain the application and are a great way to support the future development of the project.
+- View available Procurement Opportunities
+- Submit quotations directly
+- View procurement details assigned by the administrator
+- Manage their own supplier account
 
-### Demo
+Suppliers **cannot**:
 
-We have a demo of SuiteCRM 7 available online, allowing you to easily try the CRM and some of its features.
+- Edit administrator-created procurement records
+- Modify quotations submitted by other suppliers
+- Access administrative modules
 
-Try out our demo here: [Click here to visit the SuiteCRM Demo](https://suitecrm.com/demo/)
+---
 
-The demo rebuilds every hour, so any changes made will be removed automatically on a regular basis. Please note the demo is public so don't upload any personal information.
+## Group Email Integration
 
-### Updating SuiteCRM
+The customized Group Email module allows administrators to:
 
-To benefit from the latest security and bugfixes as well as the most comprehensive feature set, we recommend all users upgrade to the latest ESR release at their earliest opportunity. See our [upgrade documentation](https://docs.suitecrm.com/admin/installation-guide/upgrading/) for more detail.
+- Organize contacts into groups
+- Send emails to multiple suppliers simultaneously
+- Simplify procurement announcements
+- Reduce repetitive email sending
 
-### News and Releases
+---
 
-To stay up to date on our latest releases, including security patches and fixes we recommend you monitor our [News Page](https://suitecrm.com/about/newsroom/press/) and [Release Notes](https://docs.suitecrm.com/admin/releases/)
+## Future AI Features
 
-You can also [Subscribe to our Newsletter](https://suitecrm.com/about/about-us/sign-up-for-marketing/) or follow us on Social Media.
+Planned enhancements include AI-assisted document processing such as:
 
-### Code Contributors
+- Automatic extraction of procurement information
+- OCR document scanning
+- Auto-populating form fields from uploaded documents
+- Intelligent supplier document analysis
 
-This project exists thanks to all the people who [contribute](https://github.com/SuiteCRM/SuiteCRM/graphs/contributors) and more.
-<a href="https://github.com/SuiteCRM/SuiteCRM/graphs/contributors"><img src="https://opencollective.com/SuiteCRM/contributors.svg?avatarHeight=36&width=890&button=false" /></a>
+The goal is to minimize manual data entry and improve procurement efficiency.
 
-As an open source project, we welcome sponsorships from our individuals and organisations in our community. Your contribution to the project will help drive the SuiteCRM project forward at a greater rate.
+---
 
-If you use SuiteCRM in your organisation, please consider [sponsoring the SuiteCRM Project](https://suitecrm.com/join-the-project/suitecrm-community-sponsorship/)
+# Technologies Used
 
-Or if You want to buy the **core team** a coffee :coffee: or beer :beer:?
-Then consider a small [donation](https://opencollective.com/SuiteCRM/contribute) to help fuel our activities :heart:
+| Technology | Version |
+|------------|---------|
+| SuiteCRM | 7.15.1 |
+| PHP | 8.2.x |
+| Apache HTTP Server | 2.4.x |
+| MySQL | 8.x |
+| Homebrew | Latest |
+| macOS | Apple Silicon (M1) |
 
+---
 
-### Roadmap ### 
+# Development Environment
 
-View the [Roadmap](https://suitecrm.com/roadmap/) for details on our planned features and future direction.
+```
+MacBook Air M1
+macOS
+Apache (Homebrew)
+PHP 8.2
+MySQL
+SuiteCRM 7.15.1
+```
 
-### Support ###
+---
 
-SuiteCRM is an open-source project. If you require help with support then please use our [support forum](https://community.suitecrm.com/). By using the forums the knowledge is shared with everyone in the community. Our developer and community team members answer questions on the forum daily, but it also allows the other members of the community to contribute. If you would like customisations to specifically fit your SuiteCRM needs then please visit the [website](https://suitecrm.com/).
+# Installation
 
-SuiteCRM Ltd also offers a range of complimentary hosting and support services:
+## 1. Clone the repository
 
-- [Hosting](https://suitecrm.com/suitecrmhosted/)
-- [Support Plans](https://suitecrm.com/enterprise/support-plans/)
-- [SuiteASSURED](https://suitecrm.com/enterprise/suiteassured/)
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+```
 
-By utilising these services you are also contributing to the future development and progress of the project.
+---
 
-### License [![AGPLv3](https://img.shields.io/github/license/suitecrm/suitecrm.svg)](./LICENSE.txt)
+## 2. Move into the project
 
-SuiteCRM is published under the AGPLv3 license.
+```bash
+cd YOUR_REPOSITORY
+```
 
+---
 
+## 3. Configure Apache
 
+Point your Apache document root to the project directory.
 
+Example:
+
+```
+/opt/homebrew/var/www/
+```
+
+---
+
+## 4. Install PHP dependencies
+
+If needed:
+
+```bash
+composer install
+```
+
+---
+
+## 5. Create a MySQL database
+
+Example:
+
+```sql
+CREATE DATABASE suitecrm;
+```
+
+Import your SQL backup:
+
+```bash
+mysql -u root -p suitecrm < database.sql
+```
+
+---
+
+## 6. Configure SuiteCRM
+
+Edit:
+
+```
+config.php
+```
+
+Update:
+
+- Database Name
+- Database Username
+- Database Password
+
+---
+
+## 7. Repair the System
+
+Navigate to:
+
+```
+Admin
+→ Repair
+→ Quick Repair and Rebuild
+```
+
+---
+
+## 8. Run Apache
+
+Example (Homebrew):
+
+```bash
+brew services start httpd
+```
+
+Run MySQL:
+
+```bash
+brew services start mysql
+```
+
+---
+
+## 9. Open SuiteCRM
+
+```
+http://localhost:8080
+```
+
+---
+
+# Demo Accounts
+
+Note: Demo account credentials are not included in this repository for security purposes. They are documented in the Accomplishment Report submitted as part of this project.
+
+---
+
+# Repository Structure
+
+```
+custom/
+modules/
+include/
+themes/
+cache/
+upload/
+docs/
+README.md
+```
+
+---
+
+# Security
+
+The following files should **NOT** be committed to GitHub:
+
+```
+config.php
+config_override.php
+cache/
+upload/
+*.sql
+suitecrm.log
+vendor/
+```
+
+These files contain environment-specific configuration, uploaded files, logs, and sensitive credentials.
+
+---
+
+# License
+
+This repository contains customizations developed for educational and internship purposes.
+
+The underlying SuiteCRM software remains licensed under **AGPLv3**.
+
+Custom modules and additional source code in this repository are intended for educational, research, and demonstration purposes.
+
+---
+
+# Author
+
+**Shamel Larosa**
+
+BS Computer Science
+
+University of the Philippines Los Baños
+
+DOST-ASTI Intern
+
+---
+
+# Future Improvements
+
+- AI-assisted document processing
+- OCR-based procurement data extraction
+- Automated supplier accreditation validation
+- Dashboard analytics
+- Email notifications
+- Procurement deadline reminders
+- Approval workflow automation
+- Role-based procurement dashboards
+- Advanced reporting and analytics
