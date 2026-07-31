@@ -1,0 +1,223 @@
+<?php
+$module_name = 'PM_ProcurementRequest';
+$viewdefs [$module_name] = 
+array (
+  'EditView' => 
+  array (
+    'templateMeta' => 
+    array (
+      'maxColumns' => '2',
+      'widths' => 
+      array (
+        0 => 
+        array (
+          'label' => '10',
+          'field' => '30',
+        ),
+        1 => 
+        array (
+          'label' => '10',
+          'field' => '30',
+        ),
+      ),
+      'useTabs' => false,
+      'tabDefs' => 
+      array (
+        'LBL_EDITVIEW_PANEL5' => 
+        array (
+          'newTab' => false,
+          'panelDefault' => 'expanded',
+        ),
+        'DEFAULT' => 
+        array (
+          'newTab' => false,
+          'panelDefault' => 'expanded',
+        ),
+        'LBL_EDITVIEW_PANEL6' => 
+        array (
+          'newTab' => false,
+          'panelDefault' => 'expanded',
+        ),
+        'LBL_EDITVIEW_PANEL7' => 
+        array (
+          'newTab' => false,
+          'panelDefault' => 'expanded',
+        ),
+      ),
+    ),
+    'panels' => 
+    array (
+      'lbl_editview_panel5' => 
+      array (
+        0 => 
+        array (
+          0 => 
+          array (
+            'name' => 'date_modified',
+            'comment' => 'Date record last modified',
+            'label' => 'LBL_DATE_MODIFIED',
+          ),
+        ),
+      ),
+      'default' => 
+      array (
+        0 => 
+        array (
+          0 => 'name',
+          1 => 
+          array (
+            'name' => 'procurement_number',
+            'label' => 'LBL_PROCUREMENT_NUMBER',
+          ),
+        ),
+        1 => 
+        array (
+          0 => 
+          array (
+            'name' => 'requester',
+            'studio' => 'visible',
+            'label' => 'LBL_REQUESTER',
+          ),
+          1 => 
+          array (
+            'name' => 'modified_by_name',
+            'label' => 'LBL_MODIFIED_NAME',
+          ),
+        ),
+        2 => 
+        array (
+          0 => 
+          array (
+            'name' => 'procurement_type',
+            'studio' => 'visible',
+            'label' => 'LBL_PROCUREMENT_TYPE',
+          ),
+          1 => 
+          array (
+            'name' => 'requesting_department',
+            'studio' => 'visible',
+            'label' => 'LBL_REQUESTING_DEPARTMENT',
+          ),
+        ),
+        3 => 
+        array (
+          0 => 
+          array (
+            'name' => 'date_entered',
+            'comment' => 'Date record created',
+            'label' => 'LBL_DATE_ENTERED',
+          ),
+          1 => 
+          array (
+            'name' => 'required_date',
+            'label' => 'LBL_REQUIRED_DATE',
+          ),
+        ),
+        4 => 
+        array (
+          0 => 
+          array (
+            'name' => 'amount',
+            'label' => 'LBL_AMOUNT',
+          ),
+          1 => 
+          array (
+            'name' => 'priority',
+            'studio' => 'visible',
+            'label' => 'LBL_PRIORITY',
+          ),
+        ),
+        5 => 
+        array (
+          0 => 'assigned_user_name',
+          1 => 
+          array (
+            'name' => 'procurement_status',
+            'studio' => 'visible',
+            'label' => 'LBL_PROCUREMENT_STATUS',
+          ),
+        ),
+      ),
+      'lbl_editview_panel6' => 
+      array (
+        0 => 
+        array (
+          0 => 
+          array (
+            'name' => 'approval_status',
+            'studio' => 'visible',
+            'label' => 'LBL_APPROVAL_STATUS',
+          ),
+          1 => 
+          array (
+            'name' => 'current_approver',
+            'studio' => 'visible',
+            'label' => 'LBL_CURRENT_APPROVER',
+          ),
+        ),
+        1 => 
+        array (
+          0 => 
+          array (
+            'name' => 'approval_date',
+            'label' => 'LBL_APPROVAL_DATE',
+          ),
+          1 => 
+          array (
+            'name' => 'approved_amount',
+            'label' => 'LBL_APPROVED_AMOUNT',
+          ),
+        ),
+        2 => 
+        array (
+          0 => 
+          array (
+            'name' => 'approval_remarks',
+            'studio' => 'visible',
+            'label' => 'LBL_APPROVAL_REMARKS',
+          ),
+          1 => 
+          array (
+            'name' => 'rejection_reason',
+            'studio' => 'visible',
+            'label' => 'LBL_REJECTION_REASON',
+          ),
+        ),
+      ),
+      'lbl_editview_panel7' => 
+      array (
+        0 => 
+        array (
+          0 => 
+          array (
+            'name' => 'selected_supplier',
+            'studio' => 'visible',
+            'label' => 'LBL_SELECTED_SUPPLIER',
+          ),
+          1 => 
+          array (
+            'name' => 'completion_date',
+            'label' => 'LBL_COMPLETION_DATE',
+          ),
+        ),
+        1 => 
+        array (
+          0 => 
+          array (
+            'name' => 'procurement_result',
+            'studio' => 'visible',
+            'label' => 'LBL_PROCUREMENT_RESULT',
+          ),
+          1 => 
+          array (
+            'name' => 'remarks',
+            'studio' => 'visible',
+            'label' => 'LBL_REMARKS',
+          ),
+        ),
+      ),
+    ),
+  ),
+);
+;
+?>

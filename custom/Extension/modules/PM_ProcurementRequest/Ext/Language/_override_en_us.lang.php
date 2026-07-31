@@ -1,0 +1,29 @@
+<?php
+// created: 2026-07-30 03:47:50
+$mod_strings['LBL_PM_PROCUREMENTREQUEST_PM_REQUEST_FOR_QUOTATIONS_1_FROM_PM_REQUEST_FOR_QUOTATIONS_TITLE'] = 'Requests for Quotation';
+$mod_strings['LBL_EDITVIEW_PANEL1'] = 'Approval Information';
+$mod_strings['LBL_EDITVIEW_PANEL2'] = 'Award and Completion';
+$mod_strings['LBL_REQUESTING_DEPARTMENT'] = 'Requesting department';
+$mod_strings['LBL_DETAILVIEW_PANEL3'] = 'Budget and Status';
+$mod_strings['LBL_REQUIRED_DATE'] = 'Required date';
+$mod_strings['LBL_CURRENT_APPROVER'] = 'Current Approver';
+$mod_strings['LBL_APPROVAL_DATE'] = 'Approval Date';
+$mod_strings['LBL_APPROVAL_REMARKS'] = 'Approval Remarks';
+$mod_strings['LBL_REJECTION_REASON'] = 'Rejection Reason';
+$mod_strings['LBL_SELECTED_SUPPLIER'] = 'Awarded Supplier';
+$mod_strings['LBL_PROCUREMENT_RESULT'] = 'Procurement Result';
+$mod_strings['LBL_COMPLETION_DATE'] = 'Completion Date';
+$mod_strings['LBL_SELECTED_SUPPLIER_ACCOUNT_ID'] = 'Awarded Supplier (related Account ID)';
+$mod_strings['LBL_APPROVED_AMOUNT'] = 'Approved Amount';
+$mod_strings['LBL_RFQ_DEADLINE'] = 'RFQ Deadline';
+$mod_strings['LBL_EVALUATION_DEADLINE'] = 'Evaluation Deadline';
+$mod_strings['LBL_DELIVERY_DEADLINE'] = 'Delivery Deadline';
+$mod_strings['LBL_WARRANTY_END_DATE'] = 'Warranty End Date';
+$mod_strings['LBL_CURRENT_ACTION'] = 'Current Action';
+$mod_strings['LBL_NEXT_ACTION_DATE'] = 'Next Action Date';
+$mod_strings['LBL_BUDGET_SOURCE'] = 'Budget Source';
+$mod_strings['LBL_BUDGET_AVAILABLE'] = 'Budget Available';
+$mod_strings['LBL_DETAILVIEW_PANEL4'] = 'Procurement Monitoring';
+$mod_strings['LBL_REQUESTER'] = 'Requester';
+$mod_strings['LBL_PM_PROCUREMENTREQUEST_AOS_QUOTES_1_FROM_AOS_QUOTES_TITLE'] = 'Quotes';
+$mod_strings['LBL_EDITVIEW_PANEL3'] = 'Timeline and Reminders';

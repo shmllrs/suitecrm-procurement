@@ -1,0 +1,79 @@
+<?php
+// created: 2026-07-19 14:00:29
+$dictionary["pm_request_for_quotations_accounts_1"] = array (
+  'true_relationship_type' => 'many-to-many',
+  'from_studio' => true,
+  'relationships' => 
+  array (
+    'pm_request_for_quotations_accounts_1' => 
+    array (
+      'lhs_module' => 'PM_Request_for_Quotations',
+      'lhs_table' => 'pm_request_for_quotations',
+      'lhs_key' => 'id',
+      'rhs_module' => 'Accounts',
+      'rhs_table' => 'accounts',
+      'rhs_key' => 'id',
+      'relationship_type' => 'many-to-many',
+      'join_table' => 'pm_request_for_quotations_accounts_1_c',
+      'join_key_lhs' => 'pm_requestc56dtations_ida',
+      'join_key_rhs' => 'pm_request_for_quotations_accounts_1accounts_idb',
+    ),
+  ),
+  'table' => 'pm_request_for_quotations_accounts_1_c',
+  'fields' => 
+  array (
+    0 => 
+    array (
+      'name' => 'id',
+      'type' => 'varchar',
+      'len' => 36,
+    ),
+    1 => 
+    array (
+      'name' => 'date_modified',
+      'type' => 'datetime',
+    ),
+    2 => 
+    array (
+      'name' => 'deleted',
+      'type' => 'bool',
+      'len' => '1',
+      'default' => '0',
+      'required' => true,
+    ),
+    3 => 
+    array (
+      'name' => 'pm_requestc56dtations_ida',
+      'type' => 'varchar',
+      'len' => 36,
+    ),
+    4 => 
+    array (
+      'name' => 'pm_request_for_quotations_accounts_1accounts_idb',
+      'type' => 'varchar',
+      'len' => 36,
+    ),
+  ),
+  'indices' => 
+  array (
+    0 => 
+    array (
+      'name' => 'pm_request_for_quotations_accounts_1spk',
+      'type' => 'primary',
+      'fields' => 
+      array (
+        0 => 'id',
+      ),
+    ),
+    1 => 
+    array (
+      'name' => 'pm_request_for_quotations_accounts_1_alt',
+      'type' => 'alternate_key',
+      'fields' => 
+      array (
+        0 => 'pm_requestc56dtations_ida',
+        1 => 'pm_request_for_quotations_accounts_1accounts_idb',
+      ),
+    ),
+  ),
+);

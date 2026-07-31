@@ -1,0 +1,5 @@
+<?php
+ // created: 2026-06-28 14:25:19
+$dictionary['Contact']['fields']['jjwg_maps_lat_c']['inline_edit']=1;
+
+ ?>

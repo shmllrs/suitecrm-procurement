@@ -1,0 +1,17 @@
+<?php
+// WARNING: The contents of this file are auto-generated
+
+
+//THIS FILE IS AUTO GENERATED, DO NOT MODIFY
+$mod_strings['LBL_PO_PROCUREMENT_OPPORTUNITIES_DOCUMENTS_1_FROM_DOCUMENTS_TITLE'] = 'Documents';
+
+
+//THIS FILE IS AUTO GENERATED, DO NOT MODIFY
+$mod_strings['LBL_PO_PROCUREMENT_OPPORTUNITIES_DOCUMENTS_1_FROM_DOCUMENTS_TITLE'] = 'Documents';
+$mod_strings['LBL_PM_PROCUREMENTREQUEST_PO_PROCUREMENT_OPPORTUNITIES_1_FROM_PM_PROCUREMENTREQUEST_TITLE'] = 'Procurement Requests';
+
+
+// created: 2026-07-30 05:24:25
+$mod_strings['LBL_EDITVIEW_PANEL1'] = 'Others';
+$mod_strings['LBL_IMAGE'] = 'Documents';
+

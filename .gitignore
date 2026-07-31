@@ -1,0 +1,32 @@
+# Cache
+cache/
+upload/
+tmp/
+
+# Logs
+*.log
+suitecrm.log
+
+# Config
+config.php
+config_override.php
+
+# Database dumps
+*.sql
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Vendor
+vendor/
+
+# Node
+node_modules/
+
+# Backup
+backup/
+backups/
